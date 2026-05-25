@@ -8,6 +8,8 @@ export const subscriptionKO = {
     cta: '계속',
     ctaTrial: '무료 체험 시작',
     restore: '구매 복원',
+    privacyPolicy: '개인정보 처리방침',
+    termsOfUse: '이용약관',
     monthly: '월간',
     yearly: '연간',
     lifetime: '평생',

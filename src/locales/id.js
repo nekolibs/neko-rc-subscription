@@ -8,6 +8,8 @@ export const subscriptionID = {
     cta: 'Lanjutkan',
     ctaTrial: 'Mulai uji coba gratis',
     restore: 'Pulihkan pembelian',
+    privacyPolicy: 'Kebijakan Privasi',
+    termsOfUse: 'Ketentuan Penggunaan',
     monthly: 'Bulanan',
     yearly: 'Tahunan',
     lifetime: 'Seumur hidup',

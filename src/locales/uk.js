@@ -8,6 +8,8 @@ export const subscriptionUK = {
     cta: 'Продовжити',
     ctaTrial: 'Почати безкоштовний пробний період',
     restore: 'Відновити покупки',
+    privacyPolicy: 'Політика конфіденційності',
+    termsOfUse: 'Умови використання',
     monthly: 'Щомісячно',
     yearly: 'Щорічно',
     lifetime: 'Назавжди',

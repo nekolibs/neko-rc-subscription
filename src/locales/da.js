@@ -8,6 +8,8 @@ export const subscriptionDA = {
     cta: 'Fortsaet',
     ctaTrial: 'Start gratis proveperiode',
     restore: 'Gendan kob',
+    privacyPolicy: 'Privatlivspolitik',
+    termsOfUse: 'Brugsvilkår',
     monthly: 'Manedligt',
     yearly: 'Arligt',
     lifetime: 'Livstid',

@@ -8,6 +8,8 @@ export const subscriptionSV = {
     cta: 'Fortsätt',
     ctaTrial: 'Starta gratis provperiod',
     restore: 'Återställ köp',
+    privacyPolicy: 'Integritetspolicy',
+    termsOfUse: 'Användarvillkor',
     monthly: 'Månadsvis',
     yearly: 'Årsvis',
     lifetime: 'Livstid',

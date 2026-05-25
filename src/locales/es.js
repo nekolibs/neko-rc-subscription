@@ -8,6 +8,8 @@ export const subscriptionES = {
     cta: 'Continuar',
     ctaTrial: 'Iniciar prueba gratuita',
     restore: 'Restaurar compras',
+    privacyPolicy: 'Política de Privacidad',
+    termsOfUse: 'Términos de Uso',
     monthly: 'Mensual',
     yearly: 'Anual',
     lifetime: 'De por vida',

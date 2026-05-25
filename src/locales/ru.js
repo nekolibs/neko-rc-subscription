@@ -8,6 +8,8 @@ export const subscriptionRU = {
     cta: 'Продолжить',
     ctaTrial: 'Начать бесплатный пробный период',
     restore: 'Восстановить покупки',
+    privacyPolicy: 'Политика конфиденциальности',
+    termsOfUse: 'Условия использования',
     monthly: 'Ежемесячно',
     yearly: 'Ежегодно',
     lifetime: 'Навсегда',

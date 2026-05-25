@@ -8,6 +8,8 @@ export const subscriptionFI = {
     cta: 'Jatka',
     ctaTrial: 'Aloita ilmainen kokeilu',
     restore: 'Palauta ostokset',
+    privacyPolicy: 'Tietosuojakäytäntö',
+    termsOfUse: 'Käyttöehdot',
     monthly: 'Kuukausittain',
     yearly: 'Vuosittain',
     lifetime: 'Elinaika',

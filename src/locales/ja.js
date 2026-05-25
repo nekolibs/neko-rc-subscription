@@ -8,6 +8,8 @@ export const subscriptionJA = {
     cta: '続ける',
     ctaTrial: '無料トライアルを開始',
     restore: '購入を復元',
+    privacyPolicy: 'プライバシーポリシー',
+    termsOfUse: '利用規約',
     monthly: '月額',
     yearly: '年額',
     lifetime: '買い切り',

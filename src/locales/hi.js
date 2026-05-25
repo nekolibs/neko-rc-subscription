@@ -8,6 +8,8 @@ export const subscriptionHI = {
     cta: 'Jaree rakhen',
     ctaTrial: 'Nishulk pareekshan shuru karen',
     restore: 'Khareedaaree punastaapeet karen',
+    privacyPolicy: 'गोपनीयता नीति',
+    termsOfUse: 'उपयोग की शर्तें',
     monthly: 'Maaseek',
     yearly: 'Vaarshik',
     lifetime: 'Aajeevon',

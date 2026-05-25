@@ -8,6 +8,8 @@ export const subscriptionZH = {
     cta: '继续',
     ctaTrial: '开始免费试用',
     restore: '恢复购买',
+    privacyPolicy: '隐私政策',
+    termsOfUse: '使用条款',
     monthly: '月付',
     yearly: '年付',
     lifetime: '终身',

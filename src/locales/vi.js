@@ -8,6 +8,8 @@ export const subscriptionVI = {
     cta: 'Tiếp tục',
     ctaTrial: 'Bắt đầu dùng thử miễn phí',
     restore: 'Khôi phục giao dịch',
+    privacyPolicy: 'Chính sách Bảo mật',
+    termsOfUse: 'Điều khoản Sử dụng',
     monthly: 'Hàng tháng',
     yearly: 'Hàng năm',
     lifetime: 'Trọn đời',

@@ -8,6 +8,8 @@ export const subscriptionRO = {
     cta: 'Continuă',
     ctaTrial: 'Începe perioada de probă gratuită',
     restore: 'Restaurează achizițiile',
+    privacyPolicy: 'Politica de Confidențialitate',
+    termsOfUse: 'Termeni de Utilizare',
     monthly: 'Lunar',
     yearly: 'Anual',
     lifetime: 'Pe viață',

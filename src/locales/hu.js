@@ -8,6 +8,8 @@ export const subscriptionHU = {
     cta: 'Folytatas',
     ctaTrial: 'Ingyenes proba inditasa',
     restore: 'Vasarlasok visszaallitasa',
+    privacyPolicy: 'Adatvédelmi irányelvek',
+    termsOfUse: 'Felhasználási feltételek',
     monthly: 'Havi',
     yearly: 'Eves',
     lifetime: 'Elettartam',

@@ -8,6 +8,8 @@ export const subscriptionTH = {
     cta: 'ดำเนินการต่อ',
     ctaTrial: 'เริ่มทดลองใช้ฟรี',
     restore: 'กู้คืนการซื้อ',
+    privacyPolicy: 'นโยบายความเป็นส่วนตัว',
+    termsOfUse: 'ข้อกำหนดการใช้งาน',
     monthly: 'รายเดือน',
     yearly: 'รายปี',
     lifetime: 'ตลอดชีพ',

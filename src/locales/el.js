@@ -8,6 +8,8 @@ export const subscriptionEL = {
     cta: 'Synecheia',
     ctaTrial: 'Enarxi dorean dokimis',
     restore: 'Epanafora agoron',
+    privacyPolicy: 'Πολιτική Απορρήτου',
+    termsOfUse: 'Όροι Χρήσης',
     monthly: 'Miniaia',
     yearly: 'Etisia',
     lifetime: 'Dia viou',

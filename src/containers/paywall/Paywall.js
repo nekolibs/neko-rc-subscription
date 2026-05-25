@@ -1,15 +1,19 @@
 import {
   AnimatedTopBar,
   BlurView,
+  Link,
   ReanimatedScrollHandler,
   ScrollView,
+  Text,
   View,
   useReanimatedScroll,
   useTranslation,
 } from '@neko-os/ui'
-import { Platform } from 'react-native'
+import { Linking, Platform } from 'react-native'
 import { useState } from 'react'
 import Animated from 'react-native-reanimated'
+
+import { PRIVACY_POLICY_URL, TERMS_OF_USE_URL } from '../../config'
 
 import { useSubscription } from '../SubscriptionHandler'
 import PaywallFeatures from './PaywallFeatures'
@@ -38,6 +42,26 @@ function getTrialDays(pkg) {
   return units
 }
 
+function PaywallLegalLinks({ t }) {
+  if (!PRIVACY_POLICY_URL && !TERMS_OF_USE_URL) return null
+
+  return (
+    <View row center gap="xs" paddingV="md">
+      {PRIVACY_POLICY_URL && (
+        <Link onPress={() => Linking.openURL(PRIVACY_POLICY_URL)}>
+          <Text xs text3 underline>{t('paywall.privacyPolicy')}</Text>
+        </Link>
+      )}
+      {PRIVACY_POLICY_URL && TERMS_OF_USE_URL && <Text xs text4>·</Text>}
+      {TERMS_OF_USE_URL && (
+        <Link onPress={() => Linking.openURL(TERMS_OF_USE_URL)}>
+          <Text xs text3 underline>{t('paywall.termsOfUse')}</Text>
+        </Link>
+      )}
+    </View>
+  )
+}
+
 function PaywallScrollContent({
   image,
   title,
@@ -49,6 +73,7 @@ function PaywallScrollContent({
   monthlyPrice,
   showReturnIcon,
   modal,
+  t,
 }) {
   const { scrollHandler } = useReanimatedScroll()
 
@@ -68,6 +93,7 @@ function PaywallScrollContent({
           />
         ))}
       </View>
+      <PaywallLegalLinks t={t} />
       <View height={200} />
     </AnimatedScrollView>
   )
@@ -115,6 +141,7 @@ export default function Paywall({ modal, showReturn, footerPaddingB }) {
           monthlyPrice={monthlyPrice}
           showReturnIcon={showReturnIcon}
           modal={modal}
+          t={t}
         />
       </ReanimatedScrollHandler>
 

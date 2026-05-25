@@ -8,6 +8,8 @@ export const subscriptionCS = {
     cta: 'Pokracovat',
     ctaTrial: 'Zahajit zkusebni obdobi',
     restore: 'Obnovit nakupy',
+    privacyPolicy: 'Zásady ochrany osobních údajů',
+    termsOfUse: 'Podmínky použití',
     monthly: 'Mesicne',
     yearly: 'Rocne',
     lifetime: 'Dozivotne',

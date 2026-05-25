@@ -8,6 +8,8 @@ export const subscriptionNL = {
     cta: 'Doorgaan',
     ctaTrial: 'Start gratis proefperiode',
     restore: 'Aankopen herstellen',
+    privacyPolicy: 'Privacybeleid',
+    termsOfUse: 'Gebruiksvoorwaarden',
     monthly: 'Maandelijks',
     yearly: 'Jaarlijks',
     lifetime: 'Levenslang',

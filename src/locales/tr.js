@@ -8,6 +8,8 @@ export const subscriptionTR = {
     cta: 'Devam et',
     ctaTrial: 'Ücretsiz denemeyi başlat',
     restore: 'Satın alımları geri yükle',
+    privacyPolicy: 'Gizlilik Politikası',
+    termsOfUse: 'Kullanım Koşulları',
     monthly: 'Aylık',
     yearly: 'Yıllık',
     lifetime: 'Ömür boyu',

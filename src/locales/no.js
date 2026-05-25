@@ -8,6 +8,8 @@ export const subscriptionNO = {
     cta: 'Fortsett',
     ctaTrial: 'Start gratis prøveperiode',
     restore: 'Gjenopprett kjøp',
+    privacyPolicy: 'Personvernerklæring',
+    termsOfUse: 'Bruksvilkår',
     monthly: 'Månedlig',
     yearly: 'Årlig',
     lifetime: 'Livstid',
