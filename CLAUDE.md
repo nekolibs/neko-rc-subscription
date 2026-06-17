@@ -12,7 +12,7 @@ rcSubscription/
 │   ├── index.js                # registerSubscriptionLocales()
 │   └── <lang>.js               # One file per language
 ├── containers/
-│   ├── SubscriptionHandler.js  # Context provider + RevenueCat init
+│   ├── SubscriptionHandler.js  # Context provider + RevenueCat init + hooks (useSubscription, useIsSubscribed, useSubscribedAction)
 │   ├── SubscriptionRequired.js # Hard gate (paywall or children)
 │   ├── SubscriptionRequiredCTA.js # Soft gate (blur overlay + CTA)
 │   └── paywall/
@@ -38,6 +38,7 @@ rcSubscription/
 - Customer info updates via listener (`addCustomerInfoUpdateListener`)
 - i18n namespace is `subscription` — registered externally via `registerSubscriptionLocales(i18n)`
 - One `useTranslation('subscription')` per component, no aliasing
+- Imperative gating via `useSubscribedAction(fn?)` — runs the fn when subscribed, else opens the paywall by navigating to `subscription/active` (same route used by `SubscriptionRequiredCTA`). Supports both `useSubscribedAction(fn)` + `action()` and `useSubscribedAction()` + `action(fn)`. Use it for one-off actions; use the gate components for whole screens/regions.
 
 ## Adding a Language
 

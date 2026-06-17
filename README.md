@@ -84,6 +84,7 @@ import { ActiveSubscriptionView } from 'neko-rc-subscription'
 |--------|-------------|
 | `useSubscription()` | Full subscription context: `{ isSubscribed, isLoading, customerInfo, offerings, paywallConfig, refresh }` |
 | `useIsSubscribed()` | Shorthand boolean — `true` when active entitlement exists. |
+| `useSubscribedAction(fn?)` | Returns an action wrapper that runs `fn` when subscribed, otherwise opens the paywall. See [Gating an action](#gating-an-action). |
 
 ### Functions
 
@@ -122,6 +123,37 @@ import { ActiveSubscriptionView } from 'neko-rc-subscription'
 | `disabled` | `bool` | `false` | Bypass the gate. |
 | `size` | `string` | `'xs'` | Button size. |
 | `buttonProps` | `object` | — | Extra props forwarded to the unlock Button. |
+
+## Gating an action
+
+`useSubscribedAction` wraps any callback so it only fires for subscribed users — otherwise the paywall opens (navigates to `subscription/active`). Use it for one-off actions that don't warrant a full gate component (`SubscriptionRequired` / `SubscriptionRequiredCTA`).
+
+Two equivalent call styles:
+
+```jsx
+import { useSubscribedAction } from 'neko-rc-subscription'
+
+// Bind the fn up front
+function ExportButton() {
+  const exportData = useSubscribedAction(() => doExport())
+  return <Button label="Export" onPress={exportData} />
+}
+
+// Bind nothing — pass the fn at call time (handy when the callback varies)
+function Row({ item }) {
+  const run = useSubscribedAction()
+  return <Button label="Pin" onPress={() => run(() => pin(item))} />
+}
+```
+
+While subscription state is still loading (`isLoading`), the action is a no-op — it neither runs the fn nor opens the paywall, so an already-subscribed user is never bounced to the paywall during init.
+
+Arguments are forwarded to the wrapped fn, and its return value is passed through (or `undefined` when the paywall is shown instead):
+
+```jsx
+const save = useSubscribedAction(saveReport)
+save(reportId)            // -> saveReport(reportId) when subscribed
+```
 
 ## Package Support
 
